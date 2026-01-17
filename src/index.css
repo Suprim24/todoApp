@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body{
+    background-color: #3F3F46;
+}
+#task::-webkit-scrollbar{
+    display: none;
+}
